@@ -1,4 +1,4 @@
-// ── À remplir une seule fois (voir LISEZMOI.md, étape 2) ──────────────
+// ── À remplir une seule fois (voir docs/mise-en-ligne.md, étape 2) ──────────────
 // Supabase > Project Settings > API : "Project URL" et clé "anon public".
 // Ces deux valeurs sont faites pour être publiques, pas de souci à les mettre ici.
 window.COOKILLARDET_CONFIG = {
