@@ -148,7 +148,7 @@
     const form = el("form", { class: "panel narrow stack" },
       el("div", {}, el("h2", { text: "Bonjour chef" }), el("p", { class: "lead", text: "Connecte-toi pour publier tes avis." })),
       api.demo && el("div", { class: "notice" },
-        "Mode démo : Supabase n'est pas encore configuré (voir ", el("code", { text: "LISEZMOI.md" }),
+        "Mode démo : Supabase n'est pas encore configuré (voir ", el("code", { text: "docs/mise-en-ligne.md" }),
         "). Tu peux tout essayer, mais rien ne sera enregistré."),
       !api.demo && el("label", { class: "field" }, el("span", { text: "Email" }), email),
       !api.demo && el("label", { class: "field" }, el("span", { text: "Mot de passe" }), pass),
@@ -169,7 +169,7 @@
       el("h2", { text: "Compte non autorisé" }),
       el("p", { class: "lead" }, "Tu es connecté avec ", el("b", { text: user.email }),
         " mais ce compte n'est pas encore déclaré comme auteur. Exécute la dernière requête de ",
-        el("code", { text: "supabase/schema.sql" }), " avec cet email (étape 3 du LISEZMOI).")
+        el("code", { text: "supabase/schema.sql" }), " avec cet email (étape 3 de docs/mise-en-ligne.md).")
     ));
   }
 
