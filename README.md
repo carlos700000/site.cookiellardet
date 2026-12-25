@@ -18,9 +18,9 @@
 
 ## Le projet
 
-Au départ, des avis sur des cookies dispersés entre un fichier de commentaires et une pellicule de téléphone. Cookillardet les rassemble dans un site public que l'auteur alimente lui-même depuis son téléphone, sans toucher au code.
+Cookillardet est parti d'une blague. Au début, j'envoyais à ma sœur les meilleurs cookies de Paris par message, puis dans une note. La liste s'allongeant, j'ai décidé d'en faire un site web, que je peux alimenter depuis mon téléphone sans toucher au code.
 
-En décembre 2026, le site compte **108 enseignes testées** et **140 cookies goûtés**, de Lyon à l'île de Cat Ba.
+En décembre 2026, il compte **108 enseignes testées** et **140 cookies goûtés**, de Paris à l'île de Cat Ba, au Vietnam.
 
 ## Fonctionnalités
 
