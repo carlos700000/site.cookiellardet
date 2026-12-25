@@ -101,9 +101,9 @@ create policy "admin gère les photos masquées" on public.photos_masquees
 
 -- ============================================================
 --  ÉTAPE SUIVANTE, dans une NOUVELLE requête (pas ici) :
---  après avoir créé le compte de ton pote (Authentication > Users > Add user),
+--  après avoir créé le compte de l'auteur (Authentication > Users > Add user),
 --  remplace l'email puis exécute :
 --
 --  insert into public.admins (user_id)
---  select id from auth.users where email = 'email.de.ton.pote@exemple.fr';
+--  select id from auth.users where email = 'email.auteur@exemple.fr';
 -- ============================================================
