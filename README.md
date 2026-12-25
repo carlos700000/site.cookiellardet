@@ -20,6 +20,8 @@
 
 Cookillardet est parti d'une blague. Au début, j'envoyais à ma sœur les meilleurs cookies de Paris par message, puis dans une note. La liste s'allongeant, j'ai décidé d'en faire un site web, que je peux alimenter depuis mon téléphone sans toucher au code.
 
+J'ai imaginé le site et choisi ses fonctionnalités ; le code a été développé avec l'aide de Claude (IA).
+
 En décembre 2026, il compte **108 enseignes testées** et **140 cookies goûtés**, de Paris à l'île de Cat Ba, au Vietnam.
 
 ## Fonctionnalités
